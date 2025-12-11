@@ -10,9 +10,9 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.use("/services", require("./routes/serviceRoutes"));
-app.use("/about", require("./routes/aboutRoutes"));
-app.use("/contact", require("./routes/contactRoutes"));
+app.use("/api/services", require("./routes/serviceRoutes"));
+app.use("/api/about", require("./routes/aboutRoutes"));
+app.use("/api/contact", require("./routes/contactRoutes"));
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
